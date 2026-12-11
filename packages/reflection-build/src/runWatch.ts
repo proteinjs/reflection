@@ -2,5 +2,5 @@
 
 import { watch } from './watch';
 
-// Run the watcher in-process; no separate gulp process is spawned.
+// Run the watch in this process, on node's own file watcher.
 watch();
