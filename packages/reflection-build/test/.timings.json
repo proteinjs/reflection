@@ -1,0 +1,21 @@
+{
+  "about": "Seconds per suite over its last green runs, oldest first; the median is the suite's weight when the land tool cuts this package's shards and a CI leg cuts its share (scripts/ci/DurationSharder.js). Written by the local verify after a green run — a measure, never a gate: a stale or missing file only makes the cut less even.",
+  "suites": {
+    "test/AbstractClassDeclaration.test.ts": [0.1],
+    "test/Class.test.ts": [0.7],
+    "test/DependencySourceGraphGate.test.ts": [0.1],
+    "test/GraphEmitRelativePaths.test.ts": [0.1],
+    "test/Interface.test.ts": [0.1],
+    "test/PackageSourceFiles.test.ts": [0],
+    "test/ParseTupleParams.test.ts": [0],
+    "test/ReflectionDoctor.test.ts": [0.5],
+    "test/ReproducibleGeneratedIndex.test.ts": [2.7],
+    "test/SharedQualifiedNames.test.ts": [0.1],
+    "test/SourceRepositoryTypeFilter.test.ts": [0],
+    "test/TestSubpathContract.test.ts": [0.1],
+    "test/TypeAlias.test.ts": [0],
+    "test/ValidateDontMutate.test.ts": [0.1],
+    "test/Variable.test.ts": [0],
+    "test/WatchRebuilds.test.ts": [5.5]
+  }
+}
