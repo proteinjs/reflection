@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.1.2](https://github.com/proteinjs/reflection/compare/@proteinjs/reflection-build@2.1.1...@proteinjs/reflection-build@2.1.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **reflection-build:** the watch mode rebuilds a package on node's own file watcher ([4c2310c](https://github.com/proteinjs/reflection/commit/4c2310cf7e20d86490abef99c7425478ad7e097a))
+
+
+
+
+
 ## [2.1.1](https://github.com/proteinjs/reflection/compare/@proteinjs/reflection-build@2.1.0...@proteinjs/reflection-build@2.1.1) (2026-10-19)
 
 **Note:** Version bump only for package @proteinjs/reflection-build
